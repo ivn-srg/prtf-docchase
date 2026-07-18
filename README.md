@@ -100,4 +100,4 @@ It also supports my positioning in product-minded internal tools where the inter
 
 ## Links
 
-- **Project code**: https://github.com/ivn-srg/ADD-DOCCHASE-BOT-REPOSITORY-URL
+- **Project code**: [here](https://github.com/ivn-srg/docchase-tg-bot)
